@@ -1,0 +1,40 @@
+/* Reference-inspired package catalogue layout */
+.packages-reference { --packages-black: #111111; --packages-pink: #f50087; --packages-yellow: #ffeb00; }
+.packages-reference .page-title { color: var(--ink); text-shadow: none; }
+.packages-reference .page-head { margin-bottom: 22px; }
+.packages-reference__banner {
+  display:flex; align-items:center; justify-content:space-between; gap:14px;
+  min-height:76px; margin: 8px 0 24px; padding:18px 22px;
+  border:4px solid var(--packages-black); border-radius:0;
+  box-shadow:7px 7px 0 var(--packages-black); color:#111; font-size:1.15rem;
+}
+.packages-reference__banner--pink { background:var(--packages-pink); }
+.packages-reference__banner-note { font-size:.85rem; font-weight:700; text-decoration:underline; }
+.packages-reference .catalog-toolbar { gap:14px; margin-bottom:22px; }
+.packages-reference .search-box { width:100%; }
+.packages-reference .tabs { flex-wrap:nowrap; overflow-x:auto; padding:2px 2px 8px; }
+.packages-reference .tab { flex:none; }
+.packages-reference .package-grid { grid-template-columns:1fr; gap:22px; }
+.packages-reference .package-card {
+  position:relative; min-height:210px; gap:18px; padding:24px 26px;
+  border:4px solid var(--packages-black); border-radius:0;
+  background:#fff !important; color:#111 !important;
+  box-shadow:7px 7px 0 var(--packages-black) !important;
+}
+.packages-reference .package-card:hover { background:#fff !important; border-color:#111; transform:translate(-1px,-1px); box-shadow:9px 9px 0 #111 !important; }
+.packages-reference .package-card__name { color:#111; font-size:1.18rem; }
+.packages-reference .package-card__validity { color:#777; font-size:.8rem; }
+.packages-reference .package-card__quota { color:#333; font-size:1rem; min-height:1.5em; }
+.packages-reference .package-card__foot { align-items:center; }
+.packages-reference .package-card__price-wrap { display:flex; flex-direction:column; gap:4px; min-width:0; }
+.packages-reference .package-card .price { color:#111; font-size:1.35rem; }
+.packages-reference .package-card__code { color:#777; font-size:.78rem; overflow-wrap:anywhere; }
+.packages-reference .package-card__cta {
+  min-width:112px; justify-content:center; padding:11px 16px;
+  border:3px solid #111; border-radius:0; background:var(--packages-pink);
+  color:#fff; font-size:.95rem; box-shadow:3px 3px 0 #111;
+}
+.packages-reference .catalog-more { margin-top:24px; }
+@media (min-width:760px) {
+  .packages-reference .package-grid { grid-template-columns:repeat(2,minmax(0,1fr)); }
+}
